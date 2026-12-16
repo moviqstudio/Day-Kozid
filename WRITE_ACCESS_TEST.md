@@ -1,1 +1,0 @@
-Temporary GitHub write-access verification for the Day Kozid project. This file is intended to be removed immediately after the test.
